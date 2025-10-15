@@ -1,5 +1,7 @@
 ### Parcial No. 2 – Paralelización del 15-puzzle (C++)
 
+Repositorio GitHub: `https://github.com/idkwhattoputkk/Parcial_2_JOEMUG_PP`
+
 Este trabajo implementa un solucionador del 15-puzzle generalizado a tableros N×N. Incluye versiones secuenciales y paralelas de BFS y A* con dos heurísticas clásicas (h1: fichas fuera de lugar; h2: Manhattan). Se reportan tiempos, speedup, eficiencia y nodos expandidos por hilo.
 
 ### Cómo compilar
